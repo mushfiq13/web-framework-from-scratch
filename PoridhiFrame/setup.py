@@ -18,9 +18,9 @@ VERSION = "0.0.3"
 REQUIRED = [
     "Jinja2==3.1.6",
     "parse==1.20.2",
-    "requests==2.32.5",
+    "requests==2.33.0",
     "requests-wsgi-adapter==0.4.1",
-    "WebOb==1.8.9",
+    "WebOb==1.8.11",
     "whitenoise==6.11.0",
 ]
 
