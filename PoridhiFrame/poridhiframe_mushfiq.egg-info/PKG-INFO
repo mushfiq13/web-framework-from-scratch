@@ -1,0 +1,57 @@
+Metadata-Version: 2.4
+Name: poridhiframe-mushfiq
+Version: 0.0.3
+Summary: PoridhiFrame Python Web Framework built for learning purposes.
+Author: Mushfiqur Rahman
+Author-email: mushfiq.inbox@gmail.com
+License: MIT
+Classifier: Development Status :: 3 - Alpha
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.6
+Classifier: Programming Language :: Python :: 3.7
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Topic :: Internet :: WWW/HTTP :: WSGI :: Application
+Requires-Python: >=3.7
+Description-Content-Type: text/markdown
+Requires-Dist: Jinja2==3.1.6
+Requires-Dist: parse==1.20.2
+Requires-Dist: requests==2.32.5
+Requires-Dist: requests-wsgi-adapter==0.4.1
+Requires-Dist: WebOb==1.8.9
+Requires-Dist: whitenoise==6.11.0
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: license
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
+
+
+# PoridhiFrame: Python Web Framework built for learning purposes
+
+![purpose](https://img.shields.io/badge/purpose-learning-green.svg)
+![PyPI](https://img.shields.io/pypi/v/poridhiframe.svg)
+![Python Version](https://img.shields.io/badge/python-3.6%2B-blue.svg)
+
+PoridhiFrame is a Python web framework built for learning purposes. It
+demonstrates modern web framework architecture including middleware, routing,
+templating, and more.
+
+It's a WSGI framework and can be used with any WSGI application server such as
+Gunicorn.
+
+## Installation
+
+    ```shell
+    pip install poridhiframe
+    ```
+
+## How to use it
+
+> **Note:** Add proper documentation about your framework on how to use it.

@@ -1,0 +1,6 @@
+[run]
+omit =
+    venv/*
+    test_poridhiframe.py
+    conftest.py
+    main.py
